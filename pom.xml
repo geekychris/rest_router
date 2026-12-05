@@ -27,7 +27,7 @@
         <snappy.version>1.1.10.9</snappy.version>
         <lz4.version>1.8.1</lz4.version>
         <assertj.version>3.27.7</assertj.version>
-        <reactor-netty.version>1.2.8</reactor-netty.version>
+        <reactor-bom.version>2024.0.11</reactor-bom.version>
         <commons-compress.version>1.26.0</commons-compress.version>
         <spring-retry.version>2.0.13</spring-retry.version>
         <json-path.version>2.9.0</json-path.version>
@@ -38,6 +38,21 @@
 
     <dependencyManagement>
         <dependencies>
+            <dependency>
+                <groupId>io.projectreactor.netty</groupId>
+                <artifactId>reactor-netty-http</artifactId>
+                <version>1.2.8</version>
+            </dependency>
+            <dependency>
+                <groupId>io.projectreactor.netty</groupId>
+                <artifactId>reactor-netty-core</artifactId>
+                <version>1.2.8</version>
+            </dependency>
+            <dependency>
+                <groupId>org.xerial.snappy</groupId>
+                <artifactId>snappy-java</artifactId>
+                <version>1.1.10.9</version>
+            </dependency>
             <dependency>
                 <groupId>org.apache.commons</groupId>
                 <artifactId>commons-compress</artifactId>
